@@ -43775,3 +43775,15 @@ Fecha,Hora,Nombre Comercial,URL,Status,Codigo HTTP,Tiempo de Carga (segundos)
 2026-12-15,21:17:32,Localiza,https://www.localiza.com/mexico/es-mx,OK,200,1.87
 2026-12-15,21:17:32,Enterprise,https://enterprise.mx/,OK,200,1.13
 2026-12-15,21:17:32,Europcar,https://www.europcar.com.mx/,OK,200,0.65
+2026-12-16,08:40:09,Hertz,https://www.hertzmexico.com/,Fallo,403,0.12
+2026-12-16,08:40:09,Dollar,https://dollarmexico.com.mx/,Fallo,403,0.14
+2026-12-16,08:40:09,Thrifty,https://www.thrifty.com.mx/,Fallo,403,0.12
+2026-12-16,08:40:09,Firefly,https://www.fireflycarrental.com.mx/,Fallo,403,0.15
+2026-12-16,08:40:09,Avis,https://avis.mx/,OK,200,1.09
+2026-12-16,08:40:09,National,https://nationalcar.com.mx/,OK,200,2.94
+2026-12-16,08:40:09,Alamo,https://www.alamo.com.mx/es,OK,200,0.5
+2026-12-16,08:40:09,Mex Rent A Car,https://mexrentacar.com/es/index,OK,200,0.34
+2026-12-16,08:40:09,Budget,https://budget.com.mx/#/,OK,200,1.03
+2026-12-16,08:40:09,Localiza,https://www.localiza.com/mexico/es-mx,OK,200,1.51
+2026-12-16,08:40:09,Enterprise,https://enterprise.mx/,OK,200,0.66
+2026-12-16,08:40:09,Europcar,https://www.europcar.com.mx/,OK,200,0.82
