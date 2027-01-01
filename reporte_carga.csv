@@ -44591,3 +44591,15 @@ Fecha,Hora,Nombre Comercial,URL,Status,Codigo HTTP,Tiempo de Carga (segundos)
 2027-01-01,01:45:02,Localiza,https://www.localiza.com/mexico/es-mx,OK,200,2.06
 2027-01-01,01:45:02,Enterprise,https://enterprise.mx/,OK,200,0.84
 2027-01-01,01:45:02,Europcar,https://www.europcar.com.mx/,OK,200,0.51
+2027-01-01,10:11:27,Hertz,https://www.hertzmexico.com/,Fallo,403,0.09
+2027-01-01,10:11:27,Dollar,https://dollarmexico.com.mx/,Fallo,403,0.08
+2027-01-01,10:11:27,Thrifty,https://www.thrifty.com.mx/,Fallo,403,0.09
+2027-01-01,10:11:27,Firefly,https://www.fireflycarrental.com.mx/,Fallo,403,0.07
+2027-01-01,10:11:27,Avis,https://avis.mx/,OK,200,0.69
+2027-01-01,10:11:27,National,https://nationalcar.com.mx/,OK,200,2.48
+2027-01-01,10:11:27,Alamo,https://www.alamo.com.mx/es,OK,200,0.58
+2027-01-01,10:11:27,Mex Rent A Car,https://mexrentacar.com/es/index,OK,200,0.5
+2027-01-01,10:11:27,Budget,https://budget.com.mx/#/,OK,200,0.66
+2027-01-01,10:11:27,Localiza,https://www.localiza.com/mexico/es-mx,OK,200,1.41
+2027-01-01,10:11:27,Enterprise,https://enterprise.mx/,OK,200,0.38
+2027-01-01,10:11:27,Europcar,https://www.europcar.com.mx/,OK,200,0.64
